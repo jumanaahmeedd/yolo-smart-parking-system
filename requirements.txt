@@ -1,0 +1,5 @@
+ultralytics==8.4.41
+streamlit #web app
+opencv-python #cam
+pillow
+numpy
